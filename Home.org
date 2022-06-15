@@ -1,0 +1,76 @@
+==Welcome to the Solrac wiki!
+<html>
+<head>
+<script type="text/javascript" src="jquery.js"></script>
+<link rel="stylesheet" type="text/css" href="notification_bar_style.css">
+<script>
+ function notification()
+ {
+  $("#notification_div").slideToggle(300);
+ }
+</script>
+</head>
+<body>
+<div id="wrapper">
+
+ <div id="notification_div">
+  <span>Yesterday - You Have One Notification Pending From Yesterday</span>
+  <br>
+  <span>Today - You have No Notifications On Today</span>
+ </div>
+
+ <p id="show_notification" onclick='notification();'>Click To Show/Hide Notification Bar</p>
+
+</div>
+</body>
+</html>
+
+
+<style>
+body
+{
+ width:100%;
+ margin:0 auto;
+ padding:0px;
+ background-color:#A9D0F5;
+ font-family:helvetica;
+}
+#wrapper
+{
+ text-align:center;
+ margin:0 auto;
+ padding:0px;
+ width:100%;
+}
+#notification_div
+{
+ height:100px;
+ margin:0px;
+ background-color:#2E9AFE;
+ display:none;
+ padding:40px;
+}
+#notification_div span
+{
+ padding:15px;
+ background-color:#084B8A;
+ color:#A9D0F5;
+ border-radius:5px;
+}
+#show_notification
+{
+ padding:12px;
+ margin:0px;
+ background-color:#0174DF;
+ vertical-align:bottom;
+ color:#E0ECF8;
+ font-weight:bold;
+ font-size:17px;
+ border-top:10px solid #045FB4;
+ border-bottom:10px solid #045FB4;
+ cursor:pointer;
+}
+</style>
+
+                    
+![HHG](https://user-images.githubusercontent.com/107523054/173724370-3aec405e-871f-450b-8a99-dd2e9b592434.png)
